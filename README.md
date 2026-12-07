@@ -1,7 +1,7 @@
 # Jonix Soullink Tracker – downloads
 
 This repository only hosts the Windows installers and the files the app uses for automatic updates.
-The source code is not public.
+The source code is open source (GPL-3.0): **https://github.com/Jonix5/jonix-soullink-tracker**
 
 **Download:** see [Releases](../../releases/latest) → `Jonix-Soullink-Tracker-Setup-<version>.exe`
 
